@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" role="img" aria-label="ScriptMate — 毕业设计 · 门店经营">
+  <title>ScriptMate · 毕业设计 · 门店经营</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0C2731"/>
+      <stop offset="1" stop-color="#1A4651"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#82D7D2" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#82D7D2" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x="0.75" y="0.75" width="758.5" height="418.5" rx="31"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="760" height="420" fill="url(#bg)"/>
+    <circle cx="650" cy="180" r="240" fill="url(#glow)"/>
+    <g fill="#FFFFFF" opacity="0.055">
+      <circle cx="552" cy="44" r="2"/><circle cx="572" cy="44" r="2"/><circle cx="592" cy="44" r="2"/><circle cx="612" cy="44" r="2"/><circle cx="632" cy="44" r="2"/><circle cx="652" cy="44" r="2"/><circle cx="672" cy="44" r="2"/><circle cx="692" cy="44" r="2"/><circle cx="712" cy="44" r="2"/>
+    </g>
+    <circle cx="654" cy="196" r="120" fill="#82D7D2" opacity="0.055"/>
+    <g transform="translate(550 97) rotate(4 96 96)">
+      <rect x="0" y="0" width="192" height="194" rx="22" fill="#0A2029" stroke="#82D7D2" stroke-opacity="0.5" stroke-width="3"/>
+      <rect x="22" y="23" width="66" height="10" rx="5" fill="#82D7D2" opacity="0.9"/>
+      <circle cx="165" cy="28" r="5" fill="#F2A47E"/>
+      <rect x="22" y="55" width="148" height="24" rx="8" fill="#82D7D2" fill-opacity="0.13"/>
+      <rect x="22" y="59" width="90" height="16" rx="8" fill="#82D7D2"/>
+      <rect x="22" y="97" width="148" height="24" rx="8" fill="#F2A47E" fill-opacity="0.12"/>
+      <rect x="60" y="101" width="110" height="16" rx="8" fill="#F2A47E"/>
+      <rect x="22" y="139" width="148" height="24" rx="8" fill="#F6EFE2" fill-opacity="0.08"/>
+      <rect x="38" y="143" width="74" height="16" rx="8" fill="#F6EFE2" opacity="0.72"/>
+    </g>
+    <path d="M704 62 L711 82 L731 89 L711 96 L704 116 L697 96 L677 89 L697 82 Z" fill="#F2CA7E" opacity="0.92"/>
+    <g fill="#82D7D2" opacity="0.65"><circle cx="583" cy="315" r="3.5"/><circle cx="718" cy="320" r="3"/><circle cx="738" cy="309" r="2"/></g>
+    <rect x="48" y="55" width="24" height="6" rx="3" fill="#82D7D2"/>
+    <text x="84" y="65" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="600" letter-spacing="1.2" fill="#82D7D2">毕业设计 · 门店经营</text>
+    <text x="45" y="165" font-family="'Bahnschrift','Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="64" font-weight="800" letter-spacing="0.4" fill="#FBF4E4">ScriptMate</text>
+    <rect x="48" y="190" width="58" height="5" rx="2.5" fill="#82D7D2"/>
+    <text x="48" y="247" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Helvetica Neue',Arial,sans-serif" font-size="25" font-weight="400" fill="#D6E3DA">面向剧本杀门店的智能排期、</text>
+    <text x="48" y="286" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Helvetica Neue',Arial,sans-serif" font-size="25" font-weight="400" fill="#D6E3DA">拼车成团与经营分析平台</text>
+    <rect x="48" y="344" width="134" height="34" rx="17" fill="#82D7D2" fill-opacity="0.95" stroke="#82D7D2" stroke-opacity="0" stroke-width="1"/><text x="115" y="366.5" text-anchor="middle" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Helvetica Neue',Arial,sans-serif" font-size="16.5" font-weight="600" fill="#0C2731">Spring Boot</text>
+    <rect x="192" y="344" width="77" height="34" rx="17" fill="#F6EFE2" fill-opacity="0.09" stroke="#F6EFE2" stroke-opacity="0.25" stroke-width="1"/><text x="230.5" y="366.5" text-anchor="middle" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Helvetica Neue',Arial,sans-serif" font-size="16.5" font-weight="600" fill="#E8F0E9">Vue 3</text>
+    <rect x="279" y="344" width="77" height="34" rx="17" fill="#F6EFE2" fill-opacity="0.09" stroke="#F6EFE2" stroke-opacity="0.25" stroke-width="1"/><text x="317.5" y="366.5" text-anchor="middle" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Helvetica Neue',Arial,sans-serif" font-size="16.5" font-weight="600" fill="#E8F0E9">MySQL</text>
+    <rect x="366" y="344" width="77" height="34" rx="17" fill="#F6EFE2" fill-opacity="0.09" stroke="#F6EFE2" stroke-opacity="0.25" stroke-width="1"/><text x="404.5" y="366.5" text-anchor="middle" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Helvetica Neue',Arial,sans-serif" font-size="16.5" font-weight="600" fill="#E8F0E9">Redis</text>
+    <g transform="translate(692 361)" fill="none" stroke="#82D7D2" stroke-linecap="round" stroke-linejoin="round">
+      <circle r="23" fill="#82D7D2" fill-opacity="0.12" stroke-opacity="0.5" stroke-width="1.5"/>
+      <path d="M-9 0 H9 M2 -7 L9 0 L2 7" stroke-width="2.5"/>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="758.5" height="418.5" rx="31" fill="none" stroke="#FFFFFF" stroke-opacity="0.13" stroke-width="1.5"/>
+</svg>

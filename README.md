@@ -89,7 +89,7 @@
 ## 联系我
 
 <p>
-  <a href="mailto:2830389706@qq.com"><img src="assets/badges/email.svg" alt="邮箱：2830389706@qq.com" height="28"></a>&nbsp;
+  <a href="mailto:javen.zou@outlook.com"><img src="assets/badges/email.svg" alt="邮箱：javen.zou@outlook.com" height="28"></a>&nbsp;
   <a href="https://github.com/JavenZou"><img src="assets/badges/github.svg" alt="GitHub：@JavenZou" height="28"></a>
 </p>
 
